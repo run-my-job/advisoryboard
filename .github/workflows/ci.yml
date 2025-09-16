@@ -1,14 +1,10 @@
 name: CI
 
-on:
-  push:
-    branches:
-      - main
-
+on: push
 jobs:
   error-check:
     name: Check errors
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
 
     steps:
       - uses: actions/checkout@v4
